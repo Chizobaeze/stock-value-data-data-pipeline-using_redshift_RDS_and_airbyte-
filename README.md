@@ -7,7 +7,7 @@ This project demonstrates a **production-grade data pipeline** built using **Apa
 ## Architecture
 
 API ➜ Airflow  ➜ RDS (MYSQL) ➜ Airbyte ➜ Redshift
-
+![MySQL RDS Screenshot](https://github.com/Chizobaeze/api_stock_value_data_pipeline_using_RDS/blob/021a16682de960c108654825aae2c62d88171c51/rds.drawio.png)
 
 ---
 
